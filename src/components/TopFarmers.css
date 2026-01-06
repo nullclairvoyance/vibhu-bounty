@@ -1,0 +1,218 @@
+/* TopFarmers - Futuristic Purple Theme */
+.top-farmers-container {
+    background: linear-gradient(135deg, rgba(20, 20, 28, 0.95) 0%, rgba(15, 15, 20, 0.98) 100%);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    border-radius: 20px;
+    padding: 28px;
+    overflow: hidden;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    margin: 20px -28px;
+    padding: 0 28px;
+}
+
+.farmers-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.farmers-table th {
+    text-align: left;
+    padding: 14px 12px;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.4);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.farmers-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid rgba(139, 92, 246, 0.05);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.farmers-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.farmers-table tbody tr:hover {
+    background: rgba(139, 92, 246, 0.04);
+}
+
+.farmer-row {
+    background: rgba(124, 58, 237, 0.02);
+}
+
+.organic-row {
+    background: rgba(168, 85, 247, 0.02);
+}
+
+.rank {
+    text-align: center;
+    width: 60px;
+}
+
+.rank-medal {
+    display: inline-block;
+}
+
+.rank-medal.gold {
+    color: #ffd700;
+    filter: drop-shadow(0 0 4px rgba(255, 215, 0, 0.4));
+}
+
+.rank-medal.silver {
+    color: #c0c0c0;
+    filter: drop-shadow(0 0 3px rgba(192, 192, 192, 0.4));
+}
+
+.rank-medal.bronze {
+    color: #cd7f32;
+    filter: drop-shadow(0 0 3px rgba(205, 127, 50, 0.4));
+}
+
+.rank-number {
+    font-size: 0.8125rem;
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 500;
+}
+
+.address a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #a78bfa;
+    text-decoration: none;
+    font-family: 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 0.8125rem;
+    transition: color 0.2s ease;
+}
+
+.address a:hover {
+    color: #c4b5fd;
+}
+
+.external-icon {
+    opacity: 0.4;
+    transition: opacity 0.2s ease;
+}
+
+.address a:hover .external-icon {
+    opacity: 1;
+}
+
+.lp-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 6px;
+    background: rgba(147, 51, 234, 0.12);
+    color: #a855f7;
+    font-size: 0.625rem;
+    font-weight: 600;
+    border-radius: 4px;
+    vertical-align: middle;
+    letter-spacing: 0.03em;
+}
+
+.volume {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.share {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.net-position {
+    font-family: 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 0.8125rem;
+}
+
+.net-position.suspicious {
+    color: #8b5cf6;
+    font-weight: 600;
+}
+
+.tx-count {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.badge.farmer {
+    background: rgba(124, 58, 237, 0.12);
+    color: #8b5cf6;
+}
+
+.badge.organic {
+    background: rgba(168, 85, 247, 0.12);
+    color: #c4b5fd;
+}
+
+.chart-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.2) 0%, rgba(139, 92, 246, 0.08) 100%);
+    color: #a78bfa;
+}
+
+.chart-icon-wrapper.trophy {
+    background: linear-gradient(135deg, rgba(147, 51, 234, 0.2) 0%, rgba(147, 51, 234, 0.08) 100%);
+    color: #a855f7;
+}
+
+.table-insight {
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 20px;
+    background: rgba(124, 58, 237, 0.05);
+    border: 1px solid rgba(124, 58, 237, 0.12);
+    border-radius: 12px;
+}
+
+.insight-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(124, 58, 237, 0.12);
+    color: #8b5cf6;
+    flex-shrink: 0;
+}
+
+.insight-icon-wrapper.warning {
+    background: rgba(147, 51, 234, 0.12);
+    color: #a855f7;
+}
+
+.insight-text {
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.7;
+}
+
+.insight-text strong {
+    color: #ffffff;
+    font-weight: 600;
+}

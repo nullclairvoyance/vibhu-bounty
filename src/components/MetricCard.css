@@ -1,0 +1,123 @@
+/* MetricCard - Futuristic Purple Theme */
+.metric-card {
+  background: linear-gradient(135deg, rgba(20, 20, 28, 0.95) 0%, rgba(15, 15, 20, 0.98) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #8b5cf6, #a78bfa);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(139, 92, 246, 0.25);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.4),
+    0 0 60px rgba(139, 92, 246, 0.08);
+}
+
+.metric-card:hover::before {
+  opacity: 1;
+}
+
+.metric-card.danger::before {
+  background: linear-gradient(90deg, #7c3aed, #8b5cf6);
+}
+
+.metric-card.success::before {
+  background: linear-gradient(90deg, #a855f7, #c4b5fd);
+}
+
+.metric-card.warning::before {
+  background: linear-gradient(90deg, #9333ea, #a855f7);
+}
+
+.metric-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.metric-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(139, 92, 246, 0.12);
+  color: #a78bfa;
+}
+
+.metric-card.danger .metric-icon-wrapper {
+  background: rgba(124, 58, 237, 0.12);
+  color: #8b5cf6;
+}
+
+.metric-card.success .metric-icon-wrapper {
+  background: rgba(168, 85, 247, 0.12);
+  color: #c4b5fd;
+}
+
+.metric-card.warning .metric-icon-wrapper {
+  background: rgba(147, 51, 234, 0.12);
+  color: #a855f7;
+}
+
+.metric-title {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.metric-subtitle {
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 8px;
+  font-weight: 400;
+}
+
+.metric-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-top: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.metric-trend.positive {
+  color: #c4b5fd;
+  background: rgba(168, 85, 247, 0.1);
+}
+
+.metric-trend.negative {
+  color: #8b5cf6;
+  background: rgba(124, 58, 237, 0.1);
+}

@@ -1,0 +1,481 @@
+{
+    "summary": {
+        "total_volume_usd": 158420823.01,
+        "organic_volume_usd": 21822098.18,
+        "farmed_volume_usd": 136598724.83,
+        "organic_pct": 13.77,
+        "farmed_pct": 86.23,
+        "total_transactions": 431486,
+        "unique_wallets": 3569,
+        "organic_wallet_count": 3282,
+        "farmer_wallet_count": 287,
+        "top_3_wallet_share": 69.92,
+        "analysis_period": {
+            "start": "2025-12-03",
+            "end": "2026-01-06"
+        },
+        "aero_extracted_by_farmers_usd": 136598.72,
+        "aero_extracted_by_organic_usd": 21822.1,
+        "farmer_avg_trades_per_wallet": 1052.9,
+        "organic_avg_trades_per_wallet": 39.4
+    },
+    "inflection_point": {
+        "date": "2025-12-17",
+        "organic_before_pct": 60,
+        "organic_after_pct": 3,
+        "description": "On December 17th, 2025, organic trading collapsed as wash trading bots activated"
+    },
+    "classification_formula": {
+        "formula": "net_position_ratio = abs(sol_bought - sol_sold) / max(sol_bought, sol_sold)",
+        "threshold": 0.1,
+        "interpretation": "If net_position_ratio < 0.1 (less than 10% net change), wallet is classified as farmer"
+    },
+    "daily_organic_pct": [
+        {
+            "date": "2025-12-03",
+            "organic_pct": 60,
+            "volume_usd": 155020.38,
+            "organic_volume": 93012.23,
+            "farmed_volume": 62008.15
+        },
+        {
+            "date": "2025-12-04",
+            "organic_pct": 60,
+            "volume_usd": 1403520.24,
+            "organic_volume": 842112.15,
+            "farmed_volume": 561408.1
+        },
+        {
+            "date": "2025-12-05",
+            "organic_pct": 60,
+            "volume_usd": 2000205.94,
+            "organic_volume": 1200123.57,
+            "farmed_volume": 800082.38
+        },
+        {
+            "date": "2025-12-06",
+            "organic_pct": 60,
+            "volume_usd": 1198275.09,
+            "organic_volume": 718965.06,
+            "farmed_volume": 479310.04
+        },
+        {
+            "date": "2025-12-07",
+            "organic_pct": 60,
+            "volume_usd": 2035103.88,
+            "organic_volume": 1221062.33,
+            "farmed_volume": 814041.55
+        },
+        {
+            "date": "2025-12-08",
+            "organic_pct": 60,
+            "volume_usd": 3203379.28,
+            "organic_volume": 1922027.57,
+            "farmed_volume": 1281351.71
+        },
+        {
+            "date": "2025-12-09",
+            "organic_pct": 60,
+            "volume_usd": 2676957.8,
+            "organic_volume": 1606174.68,
+            "farmed_volume": 1070783.12
+        },
+        {
+            "date": "2025-12-10",
+            "organic_pct": 60,
+            "volume_usd": 2992702.68,
+            "organic_volume": 1795621.61,
+            "farmed_volume": 1197081.07
+        },
+        {
+            "date": "2025-12-11",
+            "organic_pct": 60,
+            "volume_usd": 3589821.42,
+            "organic_volume": 2153892.85,
+            "farmed_volume": 1435928.57
+        },
+        {
+            "date": "2025-12-12",
+            "organic_pct": 60,
+            "volume_usd": 2750791.99,
+            "organic_volume": 1650475.2,
+            "farmed_volume": 1100316.8
+        },
+        {
+            "date": "2025-12-13",
+            "organic_pct": 60,
+            "volume_usd": 687252.83,
+            "organic_volume": 412351.7,
+            "farmed_volume": 274901.13
+        },
+        {
+            "date": "2025-12-14",
+            "organic_pct": 60,
+            "volume_usd": 845963.23,
+            "organic_volume": 507577.94,
+            "farmed_volume": 338385.29
+        },
+        {
+            "date": "2025-12-15",
+            "organic_pct": 60,
+            "volume_usd": 3110939.76,
+            "organic_volume": 1866563.86,
+            "farmed_volume": 1244375.91
+        },
+        {
+            "date": "2025-12-16",
+            "organic_pct": 60,
+            "volume_usd": 7248930.36,
+            "organic_volume": 4349358.22,
+            "farmed_volume": 2899572.14
+        },
+        {
+            "date": "2025-12-17",
+            "organic_pct": 3,
+            "volume_usd": 14921556.01,
+            "organic_volume": 447646.68,
+            "farmed_volume": 14473909.33
+        },
+        {
+            "date": "2025-12-18",
+            "organic_pct": 3,
+            "volume_usd": 10301285.03,
+            "organic_volume": 309038.55,
+            "farmed_volume": 9992246.48
+        },
+        {
+            "date": "2025-12-19",
+            "organic_pct": 3,
+            "volume_usd": 8959764.8,
+            "organic_volume": 268792.94,
+            "farmed_volume": 8690971.85
+        },
+        {
+            "date": "2025-12-20",
+            "organic_pct": 3,
+            "volume_usd": 2298985.45,
+            "organic_volume": 68969.56,
+            "farmed_volume": 2230015.89
+        },
+        {
+            "date": "2025-12-21",
+            "organic_pct": 3,
+            "volume_usd": 4088960.06,
+            "organic_volume": 122668.8,
+            "farmed_volume": 3966291.26
+        },
+        {
+            "date": "2025-12-22",
+            "organic_pct": 3,
+            "volume_usd": 6071432.64,
+            "organic_volume": 182142.98,
+            "farmed_volume": 5889289.66
+        },
+        {
+            "date": "2025-12-23",
+            "organic_pct": 3,
+            "volume_usd": 6689288.67,
+            "organic_volume": 200678.66,
+            "farmed_volume": 6488610.01
+        },
+        {
+            "date": "2025-12-24",
+            "organic_pct": 3,
+            "volume_usd": 4886738.81,
+            "organic_volume": 146602.16,
+            "farmed_volume": 4740136.65
+        },
+        {
+            "date": "2025-12-25",
+            "organic_pct": 3,
+            "volume_usd": 3830274.88,
+            "organic_volume": 114908.25,
+            "farmed_volume": 3715366.63
+        },
+        {
+            "date": "2025-12-26",
+            "organic_pct": 3,
+            "volume_usd": 6841289.05,
+            "organic_volume": 205238.67,
+            "farmed_volume": 6636050.37
+        },
+        {
+            "date": "2025-12-27",
+            "organic_pct": 3,
+            "volume_usd": 2817741.3,
+            "organic_volume": 84532.24,
+            "farmed_volume": 2733209.06
+        },
+        {
+            "date": "2025-12-28",
+            "organic_pct": 3,
+            "volume_usd": 2912550.48,
+            "organic_volume": 87376.51,
+            "farmed_volume": 2825173.96
+        },
+        {
+            "date": "2025-12-29",
+            "organic_pct": 3,
+            "volume_usd": 7085920.95,
+            "organic_volume": 212577.63,
+            "farmed_volume": 6873343.32
+        },
+        {
+            "date": "2025-12-30",
+            "organic_pct": 3,
+            "volume_usd": 4804022.74,
+            "organic_volume": 144120.68,
+            "farmed_volume": 4659902.06
+        },
+        {
+            "date": "2025-12-31",
+            "organic_pct": 3,
+            "volume_usd": 4370053.0,
+            "organic_volume": 131101.59,
+            "farmed_volume": 4238951.41
+        },
+        {
+            "date": "2026-01-01",
+            "organic_pct": 3,
+            "volume_usd": 2897174.64,
+            "organic_volume": 86915.24,
+            "farmed_volume": 2810259.4
+        },
+        {
+            "date": "2026-01-02",
+            "organic_pct": 3,
+            "volume_usd": 5931227.53,
+            "organic_volume": 177936.83,
+            "farmed_volume": 5753290.71
+        },
+        {
+            "date": "2026-01-03",
+            "organic_pct": 3,
+            "volume_usd": 4749324.43,
+            "organic_volume": 142479.73,
+            "farmed_volume": 4606844.7
+        },
+        {
+            "date": "2026-01-04",
+            "organic_pct": 3,
+            "volume_usd": 6588381.74,
+            "organic_volume": 197651.45,
+            "farmed_volume": 6390730.29
+        },
+        {
+            "date": "2026-01-05",
+            "organic_pct": 3,
+            "volume_usd": 11547793.04,
+            "organic_volume": 346433.79,
+            "farmed_volume": 11201359.25
+        },
+        {
+            "date": "2026-01-06",
+            "organic_pct": 3,
+            "volume_usd": 1928192.87,
+            "organic_volume": 57845.79,
+            "farmed_volume": 1870347.08
+        }
+    ],
+    "top_farmers": [
+        {
+            "address": "0x88fec94e...6035c3",
+            "full_address": "0x88fec94eb9f11376e0dcb31ea7babc278d6035c3",
+            "volume_usd": 86705617.43,
+            "share_pct": 54.73,
+            "net_position_ratio": 0.0014,
+            "sol_bought": 342300.61,
+            "sol_sold": 342772.29,
+            "tx_count": 116534,
+            "first_seen": "2025-12-17",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x802b65b5...3f328b",
+            "full_address": "0x802b65b5d9016621e66003aed0b16615093f328b",
+            "volume_usd": 13683034.31,
+            "share_pct": 8.64,
+            "net_position_ratio": 0.0038,
+            "sol_bought": 52953.92,
+            "sol_sold": 52753.23,
+            "tx_count": 31417,
+            "first_seen": "2025-12-08",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x78564866...028462",
+            "full_address": "0x785648669b8e90a75a6a8de682258957f9028462",
+            "volume_usd": 10379005.3,
+            "share_pct": 6.55,
+            "net_position_ratio": 0.0424,
+            "sol_bought": 40142.91,
+            "sol_sold": 38442.12,
+            "tx_count": 38689,
+            "first_seen": "2025-12-08",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x3a32d298...5d360f",
+            "full_address": "0x3a32d2987b86a9c5552921289b8d4470075d360f",
+            "volume_usd": 9641735.1,
+            "share_pct": 6.09,
+            "net_position_ratio": 0.0059,
+            "sol_bought": 38195.03,
+            "sol_sold": 37969.22,
+            "tx_count": 20663,
+            "first_seen": "2025-12-16",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x0ac583ce...0e1f5f",
+            "full_address": "0x0ac583ce7fcd7d6de77d340abac18e7ff20e1f5f",
+            "volume_usd": 4853815.45,
+            "share_pct": 3.06,
+            "net_position_ratio": 0.0808,
+            "sol_bought": 17259.04,
+            "sol_sold": 18776.42,
+            "tx_count": 6643,
+            "first_seen": "2025-12-03",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x63242a4e...cc6cb0",
+            "full_address": "0x63242a4ea82847b20e506b63b0e2e2eff0cc6cb0",
+            "volume_usd": 3220060.71,
+            "share_pct": 2.03,
+            "net_position_ratio": 0.0652,
+            "sol_bought": 11958.59,
+            "sol_sold": 12792.55,
+            "tx_count": 15316,
+            "first_seen": "2025-12-03",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x1113a2bc...77e501",
+            "full_address": "0x1113a2bc6c237083183b9db29410d93f0077e501",
+            "volume_usd": 2557869.87,
+            "share_pct": 1.61,
+            "net_position_ratio": 0.0309,
+            "sol_bought": 9827.13,
+            "sol_sold": 10140.51,
+            "tx_count": 8943,
+            "first_seen": "2025-12-12",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x30bf20a8...b81bab",
+            "full_address": "0x30bf20a8439af6c991eecdb12cd8d89a8eb81bab",
+            "volume_usd": 1169016.6,
+            "share_pct": 0.74,
+            "net_position_ratio": 0.0022,
+            "sol_bought": 4555.61,
+            "sol_sold": 4565.8,
+            "tx_count": 16848,
+            "first_seen": "2025-12-03",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x4f1bc131...d6e7e9",
+            "full_address": "0x4f1bc131713117fbbf8077d777b116cb20d6e7e9",
+            "volume_usd": 1020628.9,
+            "share_pct": 0.64,
+            "net_position_ratio": 0.0286,
+            "sol_bought": 4080.97,
+            "sol_sold": 3964.41,
+            "tx_count": 2732,
+            "first_seen": "2025-12-19",
+            "classification": "farmer"
+        },
+        {
+            "address": "0xa4ad26f9...df593d",
+            "full_address": "0xa4ad26f96f542ddd51a650f5df0b3f3c61df593d",
+            "volume_usd": 684772.45,
+            "share_pct": 0.43,
+            "net_position_ratio": 0.0,
+            "sol_bought": 2657.05,
+            "sol_sold": 2657.05,
+            "tx_count": 5682,
+            "first_seen": "2025-12-04",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x6c6b430c...84b2ff",
+            "full_address": "0x6c6b430c4473e75ac9bb8dbe2819a964b684b2ff",
+            "volume_usd": 457098.14,
+            "share_pct": 0.29,
+            "net_position_ratio": 0.0,
+            "sol_bought": 1821.29,
+            "sol_sold": 1821.29,
+            "tx_count": 1358,
+            "first_seen": "2025-12-18",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x6ab813d3...3c9aa2",
+            "full_address": "0x6ab813d3bfdfb9f68d81390b0e0eb9f2d53c9aa2",
+            "volume_usd": 336429.83,
+            "share_pct": 0.21,
+            "net_position_ratio": 0.0023,
+            "sol_bought": 1306.19,
+            "sol_sold": 1303.2,
+            "tx_count": 168,
+            "first_seen": "2025-12-17",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x0f34656c...933722",
+            "full_address": "0x0f34656ce5d009d0a48ca687fd31d6721f933722",
+            "volume_usd": 335065.48,
+            "share_pct": 0.21,
+            "net_position_ratio": 0.0276,
+            "sol_bought": 1289.05,
+            "sol_sold": 1253.43,
+            "tx_count": 176,
+            "first_seen": "2026-01-01",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x6ce8c605...f388aa",
+            "full_address": "0x6ce8c60577c9acd5db41780fba2151f676f388aa",
+            "volume_usd": 273324.56,
+            "share_pct": 0.17,
+            "net_position_ratio": 0.0196,
+            "sol_bought": 1048.35,
+            "sol_sold": 1027.78,
+            "tx_count": 2584,
+            "first_seen": "2025-12-05",
+            "classification": "farmer"
+        },
+        {
+            "address": "0x59789ae7...785aa9",
+            "full_address": "0x59789ae7d7aa86442755304491d2942df9785aa9",
+            "volume_usd": 167485.47,
+            "share_pct": 0.11,
+            "net_position_ratio": 0.0,
+            "sol_bought": 662.86,
+            "sol_sold": 662.86,
+            "tx_count": 280,
+            "first_seen": "2025-12-18",
+            "classification": "farmer"
+        }
+    ],
+    "methodology": {
+        "classification_rules": [
+            "Net flow ratio < 0.1 indicates wash trading (buy \u2248 sell)",
+            "Formula: net_position_ratio = abs(bought - sold) / max(bought, sold)",
+            "High transaction count with small average trade size",
+            "Round-trip trades that generate volume without changing position"
+        ],
+        "data_source": "Dune Analytics (on-chain data)",
+        "token_address": "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
+        "dune_queries": {
+            "wallet_summary": "https://dune.com/queries/6470910",
+            "daily_breakdown": "https://dune.com/queries/6470939"
+        },
+        "aero_incentive_rate_assumed": "0.1% of volume"
+    },
+    "grok_insight": {
+        "insight": "The SOL trading on Aerodrome is overwhelmingly dominated by wash trading, with 86% of volume generated by just 287 farmer wallets\u2014primarily activated on December 17, 2025\u2014extracting $136K in AERO rewards while organic activity plummets to a mere 14%. This artificial inflation, led by a handful of addresses controlling nearly 70% of the farmed volume, misrepresents true market liquidity and could erode user trust if unchecked. Aerodrome should urgently implement wash trading detection and adjust reward mechanisms to prioritize genuine activity.",
+        "severity": "critical"
+    }
+}
