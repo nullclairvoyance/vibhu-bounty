@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 import {
   BarChart3,
   AlertTriangle,
@@ -383,6 +384,7 @@ function App() {
           </p>
         </div>
       </motion.footer>
+      <Analytics />
     </div>
   );
 }
